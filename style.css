@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.container{
+    width: 90%;
+    height: 90vh;
+    background: rgb(219, 218, 218);
+    position: relative;
+}
+.text1{
+    font-size: 120px;
+    font-weight: 800;
+    color: rgba(46, 102, 0, 0.41);
+    position: absolute;
+    top: 200px;
+    left: 300px;
+}
+.img img{
+    width: 90px;
+    position: absolute;
+    top: 230px;
+    left: 390px;
+    z-index: 99;
+}
+.img1 img{
+    width: 200px;
+    height: auto;
+    position: absolute;
+    top: 75px;
+    left: 335px;
+    shadow: 0 0 10px;
+}
+.text2{
+    font-size: 120px;
+    font-weight: 800;
+    color: hsla(93, 100%, 20%, 0.41);
+    position: absolute;
+    top: 200px;
+    left: 480px;
+}
+.line{
+    border: 5px solid rgba(82, 82, 82, 0.693) ;
+    border-radius: 50%;
+    filter: blur(3px);
+    width: 80px;
+    position: absolute;
+    top: 325px;
+    left: 395px;
+}
